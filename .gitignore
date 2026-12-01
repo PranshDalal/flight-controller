@@ -24,3 +24,6 @@ unity/*.stackdump
 
 # OS cruft
 .DS_Store
+
+# KiCad local history (auto-backups, each is its own git repo)
+.history/
